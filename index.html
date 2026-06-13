@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ceará Monitor — inteligência regional</title>
+    <meta name="description" content="Painel público de inteligência regional do estado do Ceará." />
+  </head>
+  <body>
+    <div id="app">
+      <header id="topbar">
+        <h1>Ceará<span>Monitor</span></h1>
+        <p class="tagline">Inteligência regional · 184 municípios</p>
+      </header>
+      <main id="layout">
+        <section id="map-wrap">
+          <div id="tabs" style="display: flex; gap: 8px; margin-bottom: 12px; border-bottom: 2px solid #ddd; overflow-x: auto;">
+            <button id="tab-map" class="tab-button active" style="padding: 10px 16px; border: none; background: none; cursor: pointer; font-weight: 600; color: #0066cc; border-bottom: 3px solid #0066cc; white-space: nowrap;">
+              🗺️ Mapa
+            </button>
+            <button id="tab-inteligencia" class="tab-button" style="padding: 10px 16px; border: none; background: none; cursor: pointer; font-weight: 600; color: #999; white-space: nowrap;">
+              🧠 Inteligência Regional
+            </button>
+            <button id="tab-tendencias" class="tab-button" style="padding: 10px 16px; border: none; background: none; cursor: pointer; font-weight: 600; color: #999; white-space: nowrap;">
+              📈 Tendências
+            </button>
+          </div>
+          <div id="map" style="display: block;"></div>
+          <div id="regional-intelligence-container" style="display: none; overflow-y: auto; max-height: 70vh; padding: 16px; background: #fff;"></div>
+          <div id="trends-dashboard-container" style="display: none; overflow-y: auto; max-height: 70vh; padding: 16px; background: var(--panel);"></div>
+          <div id="map-legend" class="card" style="display: block;">
+            <strong>Açudes monitorados</strong>
+            <div class="legend-acudes">
+              <span><i style="background:#22d3ee"></i> 90–100% / sangrando</span>
+              <span><i style="background:#84cc16"></i> 70–90%</span>
+              <span><i style="background:#eab308"></i> 50–70%</span>
+              <span><i style="background:#f59e0b"></i> 30–50%</span>
+              <span><i style="background:#ef4444"></i> abaixo de 30%</span>
+            </div>
+            <p class="muted">Tamanho do círculo ∝ capacidade. Passe o mouse nos açudes ou municípios.</p>
+          </div>
+        </section>
+        <aside id="sidebar">
+          <div class="card">
+            <h2>📰 Notícias do Ceará</h2>
+            <p class="muted source">Fonte: G1 Ceará</p>
+            <ul id="news-list"><li class="loading">Carregando…</li></ul>
+          </div>
+          <div class="card">
+            <h2>💧 Pulso hídrico</h2>
+            <div id="acudes-resumo"><p class="loading">Carregando açudes…</p></div>
+          </div>
+        </aside>
+      </main>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

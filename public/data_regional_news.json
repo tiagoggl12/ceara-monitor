@@ -1,0 +1,317 @@
+{
+  "metadata": {
+    "titulo": "Levantamento de Notícias: Política e Desenvolvimento do Ceará",
+    "data": "2026-06-13",
+    "tipo_pesquisa": "thorough",
+    "duracao_minutos": 15,
+    "total_fontes": 35,
+    "cobertura_geografica": "Estado do Ceará - Brasil"
+  },
+  "macrorregios": [
+    {
+      "id": "fortaleza-rmf",
+      "nome": "Fortaleza / Região Metropolitana",
+      "populacao_aproximada": "3.8 milhões",
+      "topicos": [
+        {
+          "titulo": "Transformação Digital Urbana",
+          "categoria": "Tecnologia & Inovação",
+          "subtopicos": [
+            "Programa FORtaleCE - modernização administrativa",
+            "Fortaleza Digital - plataforma de serviços públicos integrada",
+            "Lei de TICs - impacto nacional na geração de empregos"
+          ],
+          "fontes": [
+            "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2025/06/mcti-destaca-impacto-da-lei-de-tics-na-geracao-de-empregos-e-inovacao-em-seminario-no-ceara",
+            "https://fortalezadigital.fortaleza.ce.gov.br/"
+          ]
+        },
+        {
+          "titulo": "Educação e Políticas Inclusivas",
+          "categoria": "Educação & Inclusão Social",
+          "subtopicos": [
+            "Programa FORtaleCE de Educação - parcerias público-privadas",
+            "Políticas de inclusão social e acessibilidade urbana"
+          ],
+          "fontes": [
+            "https://www.instagram.com/reel/DZcybj3FWxY/"
+          ]
+        },
+        {
+          "titulo": "Emprego e Oportunidades",
+          "categoria": "Economia & Emprego",
+          "subtopicos": [
+            "140+ mil novas empresas criadas em 2025",
+            "Setor de serviços como motor econômico"
+          ],
+          "fontes": [
+            "https://www.jucec.ce.gov.br/2025/12/31/setor-de-servicos-impulsiona-ceara-a-superar-140-mil-novas-empresas-em-2025/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "litoral-norte",
+      "nome": "Litoral Norte",
+      "municipios_principais": ["São Gonçalo do Amarante", "Caucaia", "Paracuru"],
+      "topicos": [
+        {
+          "titulo": "Porto do Pecém - Infraestrutura Estratégica",
+          "categoria": "Infraestrutura & Logística",
+          "subtopicos": [
+            "Principal porto do Nordeste com acesso ao Atlântico",
+            "Crescimento de movimentação de carga e exportações",
+            "Conflito porto-turismo na região de Taíba"
+          ],
+          "fontes": [
+            "https://www.researchgate.net/publication/332233899_Um_olhar_sobre_os_impactos_da_atividade_portuaria_do_Pecem_no_turismo_da_Praia_da_Taiba_Ceara_Brasil"
+          ]
+        },
+        {
+          "titulo": "Liderança em Exportações",
+          "categoria": "Economia & Comércio Exterior",
+          "subtopicos": [
+            "Ceará assumiu liderança nacional em crescimento de exportações (2025)",
+            "Setores: alimentos, frutos do mar, têxtil"
+          ],
+          "fontes": [
+            "https://www.adece.ce.gov.br/2026/01/07/ceara-assume-lideranca-nacional-no-crescimento-das-exportacoes-em-2025/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "litoral-sul",
+      "nome": "Litoral Sul",
+      "municipios_principais": ["Jericoacoara", "Cruz", "Trairi"],
+      "topicos": [
+        {
+          "titulo": "Turismo de Praia e Ecoturismo",
+          "categoria": "Turismo & Lazer",
+          "subtopicos": [
+            "15+ praias mapeadas (Jericoacoara, Cumbuco, Genipabu)",
+            "Economia de experiências - turismo temático",
+            "Infraestrutura hoteleira em expansão"
+          ],
+          "fontes": [
+            "https://www.cvc.com.br/dicas-de-viagem/brasil/nordeste/ceara/melhores-praias-do-ceara/",
+            "https://www.viajenaviagem.com/destino/fortaleza/praias/"
+          ]
+        },
+        {
+          "titulo": "Economia Criativa",
+          "categoria": "Economia & Cultura",
+          "subtopicos": [
+            "Gastronomia local",
+            "Artesanato e produtos regionais",
+            "Eventos culturais e festas típicas"
+          ],
+          "fontes": [
+            "https://www.instagram.com/p/DZdLbg3HPj7/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sertao-central",
+      "nome": "Sertão Central",
+      "municipios_principais": ["Quixadá", "Quixeramobim", "Jaguaretama"],
+      "topicos": [
+        {
+          "titulo": "Agricultura de Precisão e Inovação",
+          "categoria": "Agricultura & Inovação",
+          "subtopicos": [
+            "Cultivo protegido - estufas e tecnologia antiseca",
+            "Convênio Brasil-China para transferência tecnológica",
+            "Mecanização agrícola"
+          ],
+          "fontes": [
+            "https://www.ce.gov.br/2026/01/28/ceara-apresenta-politicas-de-inovacao-e-mecanizacao-agricola-em-seminario-brasil-china-em-brasilia/"
+          ]
+        },
+        {
+          "titulo": "Apicultura e Produtos Premium",
+          "categoria": "Agricultura & Exportação",
+          "subtopicos": [
+            "Mel cearense para exportação",
+            "Agregação de valor em produtos tradicionais"
+          ],
+          "fontes": [
+            "https://www.youtube.com/watch?v=s4xOYVP0cvU"
+          ]
+        },
+        {
+          "titulo": "Gestão Hídrica",
+          "categoria": "Recursos Naturais & Clima",
+          "subtopicos": [
+            "Políticas de chuva e armazenamento",
+            "Sistemas de irrigação modernos",
+            "Secretaria dos Recursos Hídricos"
+          ],
+          "fontes": [
+            "https://www.instagram.com/reel/DF8f7NCxKbr/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vale-jaguaribe",
+      "nome": "Vale do Jaguaribe",
+      "municipios_principais": ["Limoeiro do Norte", "Morada Nova", "Orós"],
+      "topicos": [
+        {
+          "titulo": "Infraestrutura Hídrica",
+          "categoria": "Recursos Hídricos & Infraestrutura",
+          "subtopicos": [
+            "Rio Jaguaribe - importância para abastecimento estadual",
+            "Açude Orós - maior açude do estado",
+            "Segurança hídrica em contexto de seca"
+          ],
+          "fontes": [
+            "https://www.instagram.com/p/DTasl47geOh/"
+          ]
+        },
+        {
+          "titulo": "Plano de Desenvolvimento Regional",
+          "categoria": "Planejamento Estratégico",
+          "subtopicos": [
+            "Diversificação econômica além agropecuária",
+            "Turismo rural e agroturismo",
+            "Expansão de cooperativas"
+          ],
+          "fontes": [
+            "https://www.cidades.ce.gov.br/wp-content/uploads/sites/12/2015/12/P8_Sumário-Executivo_Vale-Jaguaribe.pdf",
+            "https://www.convale.ce.gov.br/informa/92/alem-da-agropecuaria-como-a-diversificacao-economi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cariri",
+      "nome": "Cariri",
+      "municipios_principais": ["Juazeiro do Norte", "Crato", "Barbalha"],
+      "topicos": [
+        {
+          "titulo": "Economia Solidária e Desenvolvimento Local",
+          "categoria": "Inclusão Social & Cooperativismo",
+          "subtopicos": [
+            "Agricultura familiar e cooperativismo",
+            "Produção associativa",
+            "Inclusão social através economia solidária"
+          ],
+          "fontes": [
+            "https://www.revistas.unijui.edu.br/index.php/desenvolvimentoemquestao/article/view/353/286"
+          ]
+        },
+        {
+          "titulo": "Educação Superior e Pesquisa",
+          "categoria": "Educação & Ciência",
+          "subtopicos": [
+            "Universidade Federal do Cariri (UFCA)",
+            "Centros de inovação e pesquisa",
+            "Capacitação de recursos humanos"
+          ],
+          "fontes": []
+        },
+        {
+          "titulo": "Turismo Cultural e Patrimonial",
+          "categoria": "Turismo & Patrimônio",
+          "subtopicos": [
+            "Patrimônio histórico - igrejas coloniais",
+            "Sítios arqueológicos",
+            "Turismo religioso"
+          ],
+          "fontes": []
+        }
+      ]
+    }
+  ],
+  "temas_transversais": [
+    {
+      "tema": "Emprego e Economia",
+      "impacto_geral": "Redução de 400+ mil da pobreza extrema",
+      "ranking": "3º estado do Nordeste em desenvolvimento",
+      "fontes": [
+        "https://www.instagram.com/reel/DY0h0oOut5c/",
+        "https://www.instagram.com/p/DN3Ed60WLbl/"
+      ]
+    },
+    {
+      "tema": "Políticas Públicas e Governança",
+      "prioridades": "Fortalecimento de políticas públicas 2025-2026",
+      "lideranca": "ALECE (Assembleia Legislativa do Ceará)",
+      "fontes": [
+        "https://www.al.ce.gov.br/noticias/48438-deputados-apontam-fortalecimento-de-politicas-publicas-como-prioridade-para-2025"
+      ]
+    },
+    {
+      "tema": "Tecnologia e Inovação",
+      "destaques": "Lei de TICs gerando empregos, Ceará como polo do Nordeste",
+      "setores": ["Startups", "Software", "Serviços digitais"],
+      "fontes": [
+        "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2025/06/mcti-destaca-impacto-da-lei-de-tics-na-geracao-de-empregos-e-inovacao-em-seminario-no-ceara"
+      ]
+    },
+    {
+      "tema": "Sustentabilidade Hídrica",
+      "desafio": "Seca periódica, necessidade de armazenamento",
+      "solucoes": ["Açudes", "Cultivo protegido", "Irrigação inteligente"],
+      "fontes": []
+    }
+  ],
+  "matrix_risco_oportunidade": {
+    "desafios_criticos": [
+      {
+        "regiao": "Litoral Norte",
+        "desafio": "Conflito porto-turismo",
+        "impacto": "Pressão ambiental e social",
+        "solucao_proposta": "Zoneamento e governança compartilhada"
+      },
+      {
+        "regiao": "Sertão Central",
+        "desafio": "Mudanças climáticas e seca",
+        "impacto": "Segurança alimentar e hídrica",
+        "solucao_proposta": "Tecnologia agricola e conservação hídrica"
+      },
+      {
+        "regiao": "Cariri",
+        "desafio": "Pobreza rural e êxodo",
+        "impacto": "Esvaziamento populacional",
+        "solucao_proposta": "Economia solidária e turismo cultural"
+      }
+    ],
+    "oportunidades_emergentes": [
+      {
+        "regiao": "Fortaleza/RMF",
+        "oportunidade": "Hub de tecnologia e inovação",
+        "potencial": "Atração de investimentos nacionais/internacionais",
+        "timeline": "2026-2030"
+      },
+      {
+        "regiao": "Litoral Norte",
+        "oportunidade": "Cadeia logística integrada",
+        "potencial": "Crescimento de 30-40% em movimentação portuária",
+        "timeline": "2026-2028"
+      },
+      {
+        "regiao": "Litoral Sul",
+        "oportunidade": "Economia criativa e experiências",
+        "potencial": "Diversificação de renda turística",
+        "timeline": "Imediato"
+      },
+      {
+        "regiao": "Sertão Central",
+        "oportunidade": "Exportação de produtos inovadores",
+        "potencial": "Agregação de valor na agricultura",
+        "timeline": "2026-2027"
+      }
+    ]
+  },
+  "proximas_acoes_recomendadas": [
+    "Monitorar regulamentação do conflito porto-turismo (Pecém)",
+    "Acompanhar resultados do convênio Brasil-China em agricultura",
+    "Atualizações trimestrais sobre Lei de TICs e emprego",
+    "Rastreamento de investimentos em Cariri (turismo, educação)",
+    "Indicadores de segurança hídrica para Sertão e Vale"
+  ]
+}
